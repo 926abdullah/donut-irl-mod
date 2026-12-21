@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "zqrox.donutirl.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["TextDisplayMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "donutirl",
+  "version": "${version}",
+  "name": "Donut IRL Price",
+  "description": "Shows the real-life dollar value next to in-game money (DonutSMP style nametags).",
+  "authors": ["ZQROX"],
+  "environment": "client",
+  "entrypoints": { "client": ["zqrox.donutirl.DonutIrlClient"] },
+  "mixins": ["donutirl.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
